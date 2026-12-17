@@ -2,3 +2,11 @@
 *.retry
 .vaultpass
 .vscode/
+
+# Local secrets must never be committed, including encrypted copies.
+/passwords.vault
+/unifi.vault
+/subscription-manager-local.vault
+/sat6/sat6.vault
+/ocp/ocp_keys.vault
+/znc.conf
